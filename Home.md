@@ -1,1 +1,7 @@
-Welcome to the cloud-docs wiki!
+# Cloud Challenge
+
+Here is my documentation of my cloud challenge project. 
+
+Beginners task
+
+- 
