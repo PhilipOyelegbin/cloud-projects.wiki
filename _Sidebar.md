@@ -1,4 +1,6 @@
-### Beginners
+# [CozyCloudChallenge](https://github.com/PhilipOyelegbin/cloud-docs/wiki)
+
+## Beginners
 
 * [Day 1-2](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-01%E2%80%9002)
 * [Day 3-4](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-03%E2%80%9004)
