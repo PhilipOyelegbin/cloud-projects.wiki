@@ -5,11 +5,11 @@ Google Cloud Architecture Framework is googles version of a well-architected fra
 The Google Cloud Architecture Framework is organized into six categories.  
 
 1. System design: It defines the architecture, components, modules, interfaces, and data needed to satisfy cloud system requirements.
-2. Operational excellence: It involves the ability to efficiently deploy, operate, monitor, and manage your cloud workloads.
-3. Security, privacy and compliance: It describe ways to maximize the security of your data and workloads in the cloud, design for privacy, and align with regulatory requirements and standards.
-4. Reliability: It involves the ability to design and operate resilient and highly available workloads in the cloud.
-5. Cost optimization: It defines how to maximize the business value of your investment in Google Cloud.
-6. Performance optimization: It provides insight on how to design and tune your cloud resources for optimal performance.
+1. Operational excellence: It involves the ability to efficiently deploy, operate, monitor, and manage your cloud workloads.
+1. Security, privacy and compliance: It describe ways to maximize the security of your data and workloads in the cloud, design for privacy, and align with regulatory requirements and standards.
+1. Reliability: It involves the ability to design and operate resilient and highly available workloads in the cloud.
+1. Cost optimization: It defines how to maximize the business value of your investment in Google Cloud.
+1. Performance optimization: It provides insight on how to design and tune your cloud resources for optimal performance.
 
 ## Buckets
 
