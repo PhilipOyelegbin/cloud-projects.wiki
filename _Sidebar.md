@@ -1,4 +1,4 @@
-# [CozyCloudChallenge](https://github.com/PhilipOyelegbin/cloud-docs/wiki)
+## [Home](https://github.com/PhilipOyelegbin/cloud-docs/wiki)
 
 ## Beginners
 
