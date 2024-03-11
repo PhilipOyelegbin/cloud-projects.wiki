@@ -9,4 +9,4 @@ Beginners task
 - [Day 5-6](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-5%E6%80%902)
 - [Day 7-8](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-7%E8%80%902)
 - [Day 9-10](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-9%E10%80%902)
-- [Day 11](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-11%80%902)
+- [Day 11](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-11)
