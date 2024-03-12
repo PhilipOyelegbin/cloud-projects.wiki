@@ -9,5 +9,5 @@
 * [Day 9-10](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-09%E2%80%9010)
 * [Day 11](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-11)
 * [Day 12-15](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-12%E2%80%9015)
-* [Day 16-17](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-11)
-* [Day 18-20](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-11)
+* [Day 16-17](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-16%E2%80%9017)
+* [Day 18-20](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-18%E2%80%9020)
