@@ -11,3 +11,5 @@
 * [Day 12-15](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-12%E2%80%9015)
 * [Day 16-17](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-16%E2%80%9017)
 * [Day 18-20](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-18%E2%80%9020)
+* [Day 21-23](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-21%E2%80%9023)
+* [Day 24-25](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-24%E2%80%9025)
