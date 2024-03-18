@@ -5,4 +5,4 @@
 * Created a MySQL instance and added a user.
 * Created a database and added a sample table. 
 
-[Mysql instance](https://youtu.be/Qzz7wLxkPSM?si=rNC_6MYXXfCXVm6-)
+[Mysql instance on gcp](https://youtu.be/Qzz7wLxkPSM?si=rNC_6MYXXfCXVm6-)
