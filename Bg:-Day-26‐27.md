@@ -1,2 +1,2 @@
-# CozyCloudChallenge 26-27
+# CozyCloudChallenge Day 26-27
 
