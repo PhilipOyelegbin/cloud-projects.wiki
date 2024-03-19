@@ -14,5 +14,5 @@
 * [Day 21-23](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-21%E2%80%9023)
 * [Day 24-25](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-24%E2%80%9025)
 * [Day 26-27](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-26%E2%80%9027)
-* [Day 28-29](https://)
-* [Day 30](https://)
+* [Day 28-29](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-28%E2%80%9029)
+* [Day 30](https://github.com/PhilipOyelegbin/cloud-docs/wiki/Bg:-Day-30)
