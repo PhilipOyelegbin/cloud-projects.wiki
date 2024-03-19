@@ -1,4 +1,4 @@
-# CozyCloudChallenge 16-17
+# CozyCloudChallenge Day 16-17
 
 ![Databases](https://img.freepik.com/free-vector/network-database-concept_1284-4084.jpg?t=st=1710396178~exp=1710399778~hmac=726e9cc22c4a8720deb74b3cd90535fbca5f92a75ce5117aea9524cdcb449fdf&w=740)
 
