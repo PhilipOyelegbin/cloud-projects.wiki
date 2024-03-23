@@ -2,7 +2,7 @@
 
 I created different users with diverse permissions for each user on the GCP console.
 
-* billing@whogohostcom was given the Project Billing Manager role
+* billing@whogohost.com was given the Project Billing Manager role
 * peteroyelegbin@gmail.com was given Storage Object Admin and Compute Instance Admin (v1) roles
 * philipoyelegbin@gmail.com was given Cloud SQL Editor and DNS Admin roles
 
