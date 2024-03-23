@@ -1,5 +1,5 @@
 # CozyCloudChallenge Day 5-6
 
-I launch a VM  instance and also launch a second instance in a different availability zone on the same region.
+I launched a VM instance and also launched a second instance in a different availability zone in the same region.
 
-![Virtual machines](https://authorslens.netlify.app)
+![Virtual machines](https://raw.githubusercontent.com/PhilipOyelegbin/cloud-docs/projects/vm.png)
