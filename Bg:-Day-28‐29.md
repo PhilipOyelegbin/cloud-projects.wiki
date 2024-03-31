@@ -11,3 +11,5 @@ Jist had to take it a step at a time, this challenge has helped me polish my ski
 * VPC and more.
 
 Want to say a very big thank you to the **CozyCloudChallenge** team for the opportunity to do this with them, hope to do the intermediate challenge at a more convenient time ❤️
+
+Click **[HERE](https://github.com/PhilipOyelegbin/cloud-docs/wiki/CozyCloudChallenge-Day-1%E2%80%902)** for the documentation of the journey.
